@@ -1,7 +1,8 @@
-version=1.1
-file=starport-1.1.tgz
-size=12067962
-sha256=b8b8b963d12dc406d5f52e5891c99b4faa0af053c487e66c26aee5b7efb62283
+version=1.1.1
+file=starport-1.1.1.tgz
+size=12071089
+sha256=519facc888b78a47a8f84ef19aa6ce8796fdcf9515bde9a505f6be02690f0c19
+notes=1.1.1: the Ports list shows Starport Studio again (Pro's longer name didn't fit).
 notes=Audio tracks: record your mic straight onto the timeline, up to 128 bars.
 notes=Stems export, Humanize, Freeze to audio, and MIDI learn for your knobs.
 notes=PADS: hold L1 to spread a pad across 8 repeat rates; right stick sets velocity.
