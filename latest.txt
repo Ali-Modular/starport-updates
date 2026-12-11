@@ -1,0 +1,5 @@
+version=1.0
+file=starport-1.0.tgz
+size=12052535
+sha256=d5ee2e6a40c316a35217db93823e69ffa77cccc66ace3650b3380d5c6761a971
+notes=The first release of Starport Studio.
