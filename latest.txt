@@ -1,5 +1,8 @@
-version=1.0
-file=starport-1.0.tgz
-size=12052535
-sha256=d5ee2e6a40c316a35217db93823e69ffa77cccc66ace3650b3380d5c6761a971
-notes=The first release of Starport Studio.
+version=1.1
+file=starport-1.1.tgz
+size=12067962
+sha256=b8b8b963d12dc406d5f52e5891c99b4faa0af053c487e66c26aee5b7efb62283
+notes=Audio tracks: record your mic straight onto the timeline, up to 128 bars.
+notes=Stems export, Humanize, Freeze to audio, and MIDI learn for your knobs.
+notes=PADS: hold L1 to spread a pad across 8 repeat rates; right stick sets velocity.
+notes=Tempo and time changes in SONG, and a bigger, clearer top bar.
