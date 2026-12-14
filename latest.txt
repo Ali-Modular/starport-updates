@@ -1,9 +1,8 @@
-version=1.1.1
-file=starport-1.1.1.tgz
-size=12071089
-sha256=519facc888b78a47a8f84ef19aa6ce8796fdcf9515bde9a505f6be02690f0c19
-notes=1.1.1: the Ports list shows Starport Studio again (Pro's longer name didn't fit).
-notes=Audio tracks: record your mic straight onto the timeline, up to 128 bars.
-notes=Stems export, Humanize, Freeze to audio, and MIDI learn for your knobs.
-notes=PADS: hold L1 to spread a pad across 8 repeat rates; right stick sets velocity.
-notes=Tempo and time changes in SONG, and a bigger, clearer top bar.
+version=1.1.2
+file=starport-1.1.2.tgz
+size=14382661
+sha256=45019077d2417bd831409e6f48b2a9bc33ed7fccc062573155fed147e57478db
+notes=Right stick: a step a push (up/down whole numbers, left/right fine), hold to step on.
+notes=The right stick only changes pad velocity on PADS now.
+notes=Level knobs fill from the bottom, so 0 dB no longer looks maxed out.
+notes=The manual comes with the app: find it on the card in Starport/Manual.
