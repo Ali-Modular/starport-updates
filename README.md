@@ -1,1 +1,1 @@
-# starport-updates
+# starport-updates updates over wifi
